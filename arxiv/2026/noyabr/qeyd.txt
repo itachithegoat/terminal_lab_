@@ -1,0 +1,4 @@
+Bu tapsiriqda terminalda qovluq yaratmagi ve fayllarla islemeyi oyrendim.
+cat, head, tail ve grep emrleri ile fayli muxtelif cur oxumaq olur.
+Skript yazib chmod +x ile ona isleme icazesi verdim.
+En maraqlisi git ile layiheni GitHub-a yuklemek oldu.

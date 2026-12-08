@@ -2,12 +2,12 @@ Ad: Itachi
 Soyad: Uchiha
 Qrup: a2
 Maraq sahesi: kiber
-Sevdiyim emeliyyat sistemi: Linux
-Hobbi: yeni dil ogrenmek
+Sevdiyim emeliyyat sistemi: Kali Linux
+Hobbi: yeni dil oyrenmek
 Hobbi: idman etmek
 Hobbi: oyun oynamaq
 Hobbi: dostlarla danismaq
-Sevdiyim yemek: McDonalds
+Sevdiyim yemek: McDonalds , as
 Sevdiyim hava: gunesli
 Sevdiyim yer: deniz
 Arzum: kiber sahede inkisaf etmek

@@ -1,4 +1,4 @@
-Bu tapsiriqda terminalda qovluq yaratmagi ve fayllarla isledim
+Bu tapsiriqda terminalda qovluq yaratdim ve fayllarla isledim
 cat, head, tail ve grep emrleri ile fayli muxtelif cur oxumaq olar
 Skript yazib chmod +x ile ona isleme icazesi verdim
 En maraqlisi git ile layiheni GitHub-a yuklemek oldu

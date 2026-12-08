@@ -12,3 +12,6 @@ Muellif: Itachi Uchiha, Qrup: -
 ## Skriptleri nece isletmek olar
 ./hesablamalar/hesabla.sh
 ./metn/soz.sh
+
+## Qeyd
+Bu layihe Ubuntu terminal ve GitHub tapsirigi ucun hazirlanib.

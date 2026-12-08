@@ -1,6 +1,6 @@
 Ad: Itachi
 Soyad: Uchiha
-Qrup: gizli
+Qrup: a2
 Maraq sahesi: kiber
 Sevdiyim emeliyyat sistemi: Linux
 Hobbi: yeni dil ogrenmek
